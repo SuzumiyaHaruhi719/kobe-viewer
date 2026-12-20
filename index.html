@@ -6,9 +6,9 @@
   <title>KOBE Replay Viewer</title>
   
 <script type="module">
-import init, * as bindings from './kv-web-cdf58deecdb55e07.js';
+import init, * as bindings from './kv-web-6bcf8094960e0f15.js';
 
-const wasm = await init({ module_or_path: './kv-web-25aef0ae8a800c1f_bg.wasm' });
+const wasm = await init({ module_or_path: './kv-web-d6fa21b69d11a61c_bg.wasm' });
 
 
 window.wasmBindings = bindings;
@@ -117,7 +117,7 @@ dispatchEvent(new CustomEvent("TrunkApplicationStarted", {detail: {wasm}}));
       }
     };
   </script>
-<link rel="modulepreload" href="./kv-web-cdf58deecdb55e07.js" crossorigin="anonymous" integrity="sha384-0vpSDg2xk7LpTCl2ctKZCuobrnobsEzUhqSVMeuWO/yfu6rMXTDZDkUadUhkGoEh"><link rel="preload" href="./kv-web-25aef0ae8a800c1f_bg.wasm" crossorigin="anonymous" integrity="sha384-yRKRzkIVOwwwX+VfCWqVJ+WsE85LwW6hYrrb52FkwC4NboG69hAbE5Vb2WoUvvjg" as="fetch" type="application/wasm"></head>
+<link rel="modulepreload" href="./kv-web-6bcf8094960e0f15.js" crossorigin="anonymous" integrity="sha384-BPHTfHlajI/rD/E7NmOGbtodVM+OyhkS8WCITrrIyRWpXTfU/HvtSfKCJBD3GaLl"><link rel="preload" href="./kv-web-d6fa21b69d11a61c_bg.wasm" crossorigin="anonymous" integrity="sha384-PKrA2BLp8N9lxXMUzSdoocTxiOC/21W35BNFsEY57Lf3N9f0ovurCAgYG23OaNQG" as="fetch" type="application/wasm"></head>
 <body>
   <canvas id="kv-3d-canvas"></canvas>
 </body>

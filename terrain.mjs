@@ -7,12 +7,14 @@ function check(ok, code) {
     if (!ok) throw new Error(code);
 }
 
-export async function fetchRange(url, start, end, fileLen, signal) {
+// For a split map, Content-Range describes this part, but the KVT1 header describes all parts.
+export async function fetchRange(url, start, end, partBytes, signal, logicalBytes) {
     const header = start === 0 && end === HEADER;
     const size = end - start;
     check(Number.isSafeInteger(start) && Number.isSafeInteger(end) && start >= 0 &&
         size > 0 && size <= MAX_DIRECTORY &&
-        ((header && fileLen === undefined) || (Number.isSafeInteger(fileLen) && end <= fileLen)),
+        ((header && partBytes === undefined) || (Number.isSafeInteger(partBytes) && end <= partBytes)) &&
+        (logicalBytes === undefined || (Number.isSafeInteger(logicalBytes) && logicalBytes >= partBytes)),
         "KVT_REQUEST");
 
     const controller = new AbortController();
@@ -28,7 +30,7 @@ export async function fetchRange(url, start, end, fileLen, signal) {
             "KVT_RESPONSE");
         const value = response.headers.get("Content-Range");
         const total = Number(value?.split("/")[1]);
-        check(Number.isSafeInteger(total) && total >= end && (fileLen === undefined || fileLen === total) &&
+        check(Number.isSafeInteger(total) && total >= end && (partBytes === undefined || partBytes === total) &&
             value === `bytes ${range}/${total}`, "KVT_RANGE");
         const length = response.headers.get("Content-Length");
         check(length === null || length === String(size), "KVT_LENGTH");
@@ -45,7 +47,7 @@ export async function fetchRange(url, start, end, fileLen, signal) {
         }
         check(pos === size, "KVT_SHORT");
         if (header) {
-            check(new DataView(bytes.buffer).getBigUint64(8, true) === BigInt(total), "KVT_TOTAL");
+            check(new DataView(bytes.buffer).getBigUint64(8, true) === BigInt(logicalBytes ?? total), "KVT_TOTAL");
         }
         return bytes;
     } catch (error) {
