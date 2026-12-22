@@ -168,3 +168,20 @@ export const forgetPart = (spec) => forget(spec.bucket, partKey(spec));
 // A module that failed once stays failed under the same address, so each try gets its own.
 export const load = (url, bring = (u) => import(u)) =>
     again((n) => bring(n ? url + (url.includes('?') ? '&' : '?') + 'again=' + n : url));
+
+// NASA Blue Marble Next Generation, May 2004. NASA/GSFC, Reto Stöckli.
+// https://science.nasa.gov/earth/earth-observatory/blue-marble-next-generation/
+export async function blueMarble() {
+    // The 2048 x 1024 picture of NASA WorldWind (BMNG_world.topo.bathy.200405.3), public domain, next to the models.
+    const url = new URL("assets/earth.jpg", document.baseURI).href;
+    const r = await fetch(url, { credentials: "omit", referrerPolicy: "no-referrer", signal: AbortSignal.timeout(30000) });
+    if (!r.ok || Number(r.headers.get("Content-Length")) > 3000000) throw Error("Blue Marble unavailable");
+    let size = 0;
+    const parts = [];
+    for await (const part of r.body) {
+        size += part.length;
+        if (size > 3000000) throw Error("Blue Marble too large");
+        parts.push(part);
+    }
+    return createImageBitmap(new Blob(parts, { type: "image/jpeg" }));
+}
