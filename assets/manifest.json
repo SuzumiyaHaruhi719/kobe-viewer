@@ -1,7 +1,7 @@
 {
   "schema": "kobe-viewer-assets/1",
   "source": {
-    "commit": "28bb28e165b7d42a49affd797a4ed55a39cbcd3a"
+    "commit": "6fb506492eb304d0725b5ca892554a30a952e3b4"
   },
   "models": {
     "url": "models.kvms",
@@ -2848,6 +2848,594 @@
         14336,
         -14336,
         18432
+      ],
+      "levels": 7,
+      "rootCols": 1,
+      "rootRows": 1,
+      "tiles": 5461,
+      "indexBytes": 218632
+    },
+    {
+      "key": "avg_ardennes_ground",
+      "expectedId": "avg_ardennes_ground",
+      "quality": "full",
+      "url": "https://suzumiyaharuhi719.github.io/kobe-ground-2/terrain/avg_ardennes_ground.kvt.gz",
+      "bytes": 17027080,
+      "sha256": "367a31ff0edb63700392a0c1317b73190ff51578dc499f40e06d66fb97b92bce",
+      "format": "KVT1",
+      "contentEncoding": "identity",
+      "projection": {
+        "type": "local",
+        "zSign": 1,
+        "originLonDeg": 0,
+        "originLatDeg": 0,
+        "altOffsetM": 0
+      },
+      "boundsM": [
+        -16384,
+        16384,
+        -12288,
+        20480
+      ],
+      "levels": 7,
+      "rootCols": 1,
+      "rootRows": 1,
+      "tiles": 5461,
+      "indexBytes": 218632
+    },
+    {
+      "key": "avg_ireland_ground",
+      "expectedId": "avg_ireland_ground",
+      "quality": "full",
+      "url": "https://suzumiyaharuhi719.github.io/kobe-ground-2/terrain/avg_ireland_ground.kvt.gz",
+      "bytes": 19784488,
+      "sha256": "6d5638f62627db914ccef2b5bba13f8bd273bf3dd1f2eff7d82a9cbfca2a3c6b",
+      "format": "KVT1",
+      "contentEncoding": "identity",
+      "projection": {
+        "type": "local",
+        "zSign": 1,
+        "originLonDeg": 0,
+        "originLatDeg": 0,
+        "altOffsetM": 0
+      },
+      "boundsM": [
+        -8192,
+        8192,
+        -6144,
+        10240
+      ],
+      "levels": 7,
+      "rootCols": 1,
+      "rootRows": 1,
+      "tiles": 5461,
+      "indexBytes": 218632
+    },
+    {
+      "key": "avg_soviet_suburban_snow_ground",
+      "expectedId": "avg_soviet_suburban_snow_ground",
+      "quality": "full",
+      "url": "https://suzumiyaharuhi719.github.io/kobe-ground-2/terrain/avg_soviet_suburban_snow_ground.kvt.gz",
+      "bytes": 19500336,
+      "sha256": "12813e83df307f2a31cc548feeb460a914089e482086857765448e44a2504e3d",
+      "format": "KVT1",
+      "contentEncoding": "identity",
+      "projection": {
+        "type": "local",
+        "zSign": 1,
+        "originLonDeg": 0,
+        "originLatDeg": 0,
+        "altOffsetM": 0
+      },
+      "boundsM": [
+        -16384,
+        16384,
+        -12288,
+        20480
+      ],
+      "levels": 7,
+      "rootCols": 1,
+      "rootRows": 1,
+      "tiles": 5461,
+      "indexBytes": 218632
+    },
+    {
+      "key": "avg_krymsk_ground",
+      "expectedId": "avg_krymsk_ground",
+      "quality": "full",
+      "url": "https://suzumiyaharuhi719.github.io/kobe-ground-2/terrain/avg_krymsk_ground.kvt.gz",
+      "bytes": 20514280,
+      "sha256": "ef7d03a5084f3592af8f68e84fbf40f3df456460f0e426ac7b83bd15b02586a2",
+      "format": "KVT1",
+      "contentEncoding": "identity",
+      "projection": {
+        "type": "local",
+        "zSign": 1,
+        "originLonDeg": 0,
+        "originLatDeg": 0,
+        "altOffsetM": 0
+      },
+      "boundsM": [
+        -16384,
+        16384,
+        -12288,
+        20480
+      ],
+      "levels": 7,
+      "rootCols": 1,
+      "rootRows": 1,
+      "tiles": 5461,
+      "indexBytes": 218632
+    },
+    {
+      "key": "avg_snow_alps_ground",
+      "expectedId": "avg_snow_alps_ground",
+      "quality": "full",
+      "url": "https://suzumiyaharuhi719.github.io/kobe-ground-2/terrain/avg_snow_alps_ground.kvt.gz",
+      "bytes": 15994480,
+      "sha256": "697cedcb48e901a3b2bfa915e6e6a07698182180357d68e43dce8027873c42de",
+      "format": "KVT1",
+      "contentEncoding": "identity",
+      "projection": {
+        "type": "local",
+        "zSign": 1,
+        "originLonDeg": 0,
+        "originLatDeg": 0,
+        "altOffsetM": 0
+      },
+      "boundsM": [
+        -8192,
+        8192,
+        -6144,
+        10240
+      ],
+      "levels": 7,
+      "rootCols": 1,
+      "rootRows": 1,
+      "tiles": 5461,
+      "indexBytes": 218632
+    },
+    {
+      "key": "avg_stalingrad_factory_ground",
+      "expectedId": "avg_stalingrad_factory_ground",
+      "quality": "full",
+      "url": "https://suzumiyaharuhi719.github.io/kobe-ground-2/terrain/avg_stalingrad_factory_ground.kvt.gz",
+      "bytes": 17861656,
+      "sha256": "743784b1f4cef065d70d3d1b89d6fcd8d3a991c865ef5a65564f61bb4d5a7dda",
+      "format": "KVT1",
+      "contentEncoding": "identity",
+      "projection": {
+        "type": "local",
+        "zSign": 1,
+        "originLonDeg": 0,
+        "originLatDeg": 0,
+        "altOffsetM": 0
+      },
+      "boundsM": [
+        -16384,
+        16384,
+        -12288,
+        20480
+      ],
+      "levels": 7,
+      "rootCols": 1,
+      "rootRows": 1,
+      "tiles": 5461,
+      "indexBytes": 218632
+    },
+    {
+      "key": "avg_greece_ground",
+      "expectedId": "avg_greece_ground",
+      "quality": "full",
+      "url": "https://suzumiyaharuhi719.github.io/kobe-ground-2/terrain/avg_greece_ground.kvt.gz",
+      "bytes": 10709224,
+      "sha256": "61ecb3af4ef703fe3b7771657746806917319f74f7233d22d56bf2b238039ae9",
+      "format": "KVT1",
+      "contentEncoding": "identity",
+      "projection": {
+        "type": "local",
+        "zSign": 1,
+        "originLonDeg": 0,
+        "originLatDeg": 0,
+        "altOffsetM": 0
+      },
+      "boundsM": [
+        -9216,
+        7168,
+        -7168,
+        9216
+      ],
+      "levels": 7,
+      "rootCols": 1,
+      "rootRows": 1,
+      "tiles": 5461,
+      "indexBytes": 218632
+    },
+    {
+      "key": "avg_guadalcanal_ground",
+      "expectedId": "avg_guadalcanal_ground",
+      "quality": "full",
+      "url": "https://suzumiyaharuhi719.github.io/kobe-ground-2/terrain/avg_guadalcanal_ground.kvt.gz",
+      "bytes": 17280536,
+      "sha256": "d6e9824148c456f8e43ec18c0e842b49fa89430215445bca21e8e6bc930902de",
+      "format": "KVT1",
+      "contentEncoding": "identity",
+      "projection": {
+        "type": "local",
+        "zSign": 1,
+        "originLonDeg": 0,
+        "originLatDeg": 0,
+        "altOffsetM": 0
+      },
+      "boundsM": [
+        -8192,
+        8192,
+        -4096,
+        12288
+      ],
+      "levels": 7,
+      "rootCols": 1,
+      "rootRows": 1,
+      "tiles": 5461,
+      "indexBytes": 218632
+    },
+    {
+      "key": "avg_berlin_ground",
+      "expectedId": "avg_berlin_ground",
+      "quality": "full",
+      "url": "https://suzumiyaharuhi719.github.io/kobe-ground-2/terrain/avg_berlin_ground.kvt.gz",
+      "bytes": 13793800,
+      "sha256": "e00c5fd99efa1f087ff8eb65feae93a71ae1323f999c727a59c3066c99ed8ee1",
+      "format": "KVT1",
+      "contentEncoding": "identity",
+      "projection": {
+        "type": "local",
+        "zSign": 1,
+        "originLonDeg": 0,
+        "originLatDeg": 0,
+        "altOffsetM": 0
+      },
+      "boundsM": [
+        -7168,
+        9216,
+        -6144,
+        10240
+      ],
+      "levels": 7,
+      "rootCols": 1,
+      "rootRows": 1,
+      "tiles": 5461,
+      "indexBytes": 218632
+    },
+    {
+      "key": "avg_kursk_villages_ground",
+      "expectedId": "avg_kursk_villages_ground",
+      "quality": "full",
+      "url": "https://suzumiyaharuhi719.github.io/kobe-ground-2/terrain/avg_kursk_villages_ground.kvt.gz",
+      "bytes": 17691648,
+      "sha256": "06123235bfdbe2d81b46e2168ebdcdcaffc8b3fa8a7a92a801a9f4926b5b46cc",
+      "format": "KVT1",
+      "contentEncoding": "identity",
+      "projection": {
+        "type": "local",
+        "zSign": 1,
+        "originLonDeg": 0,
+        "originLatDeg": 0,
+        "altOffsetM": 0
+      },
+      "boundsM": [
+        -16384,
+        16384,
+        -12288,
+        20480
+      ],
+      "levels": 7,
+      "rootCols": 1,
+      "rootRows": 1,
+      "tiles": 5461,
+      "indexBytes": 218632
+    },
+    {
+      "key": "avg_abandoned_factory_ground",
+      "expectedId": "avg_abandoned_factory_ground",
+      "quality": "full",
+      "url": "https://suzumiyaharuhi719.github.io/kobe-ground-2/terrain/avg_abandoned_factory_ground.kvt.gz",
+      "bytes": 9475160,
+      "sha256": "b1008b1397122abda915e281320e79c85df638c292c88e0288a51256434ae9ce",
+      "format": "KVT1",
+      "contentEncoding": "identity",
+      "projection": {
+        "type": "local",
+        "zSign": 1,
+        "originLonDeg": 0,
+        "originLatDeg": 0,
+        "altOffsetM": 0
+      },
+      "boundsM": [
+        -7168,
+        9216,
+        -5120,
+        11264
+      ],
+      "levels": 7,
+      "rootCols": 1,
+      "rootRows": 1,
+      "tiles": 5461,
+      "indexBytes": 218632
+    },
+    {
+      "key": "avg_aral_sea_ground",
+      "expectedId": "avg_aral_sea_ground",
+      "quality": "full",
+      "url": "https://suzumiyaharuhi719.github.io/kobe-ground-2/terrain/avg_aral_sea_ground.kvt.gz",
+      "bytes": 18613104,
+      "sha256": "cf15e710cf590acb635660905552ec5d62d5a07a4cdbff4dd713d7537ee742e4",
+      "format": "KVT1",
+      "contentEncoding": "identity",
+      "projection": {
+        "type": "local",
+        "zSign": 1,
+        "originLonDeg": 0,
+        "originLatDeg": 0,
+        "altOffsetM": 0
+      },
+      "boundsM": [
+        -16384,
+        16384,
+        -12288,
+        20480
+      ],
+      "levels": 7,
+      "rootCols": 1,
+      "rootRows": 1,
+      "tiles": 5461,
+      "indexBytes": 218632
+    },
+    {
+      "key": "avg_european_fortress_ground",
+      "expectedId": "avg_european_fortress_ground",
+      "quality": "full",
+      "url": "https://suzumiyaharuhi719.github.io/kobe-ground-2/terrain/avg_european_fortress_ground.kvt.gz",
+      "bytes": 18890752,
+      "sha256": "f0d1b5f4f091cbbfc441e5bfd33661515444c7d83ca187bebe16421c7c346e28",
+      "format": "KVT1",
+      "contentEncoding": "identity",
+      "projection": {
+        "type": "local",
+        "zSign": 1,
+        "originLonDeg": 0,
+        "originLatDeg": 0,
+        "altOffsetM": 0
+      },
+      "boundsM": [
+        -18432,
+        14336,
+        -16384,
+        16384
+      ],
+      "levels": 7,
+      "rootCols": 1,
+      "rootRows": 1,
+      "tiles": 5461,
+      "indexBytes": 218632
+    },
+    {
+      "key": "avg_karelia_forest_a_ground",
+      "expectedId": "avg_karelia_forest_a_ground",
+      "quality": "full",
+      "url": "https://suzumiyaharuhi719.github.io/kobe-ground-2/terrain/avg_karelia_forest_a_ground.kvt.gz",
+      "bytes": 13735608,
+      "sha256": "021d284c0798e92333bea03a6ceaf3b2104a71a25d2a6b88d998db185138d399",
+      "format": "KVT1",
+      "contentEncoding": "identity",
+      "projection": {
+        "type": "local",
+        "zSign": 1,
+        "originLonDeg": 0,
+        "originLatDeg": 0,
+        "altOffsetM": 0
+      },
+      "boundsM": [
+        -4096,
+        12288,
+        -8192,
+        8192
+      ],
+      "levels": 7,
+      "rootCols": 1,
+      "rootRows": 1,
+      "tiles": 5461,
+      "indexBytes": 218632
+    },
+    {
+      "key": "avg_karantan_ground",
+      "expectedId": "avg_karantan_ground",
+      "quality": "full",
+      "url": "https://suzumiyaharuhi719.github.io/kobe-ground-2/terrain/avg_karantan_ground.kvt.gz",
+      "bytes": 18781584,
+      "sha256": "8fa89da782e3d59c6a090be4f960e38b9e603aa6f40abdba9d7c5309e58fd2bf",
+      "format": "KVT1",
+      "contentEncoding": "identity",
+      "projection": {
+        "type": "local",
+        "zSign": 1,
+        "originLonDeg": 0,
+        "originLatDeg": 0,
+        "altOffsetM": 0
+      },
+      "boundsM": [
+        -16384,
+        16384,
+        -12288,
+        20480
+      ],
+      "levels": 7,
+      "rootCols": 1,
+      "rootRows": 1,
+      "tiles": 5461,
+      "indexBytes": 218632
+    },
+    {
+      "key": "avg_poland_snow_ground",
+      "expectedId": "avg_poland_snow_ground",
+      "quality": "full",
+      "url": "https://suzumiyaharuhi719.github.io/kobe-ground-2/terrain/avg_poland_snow_ground.kvt.gz",
+      "bytes": 16419416,
+      "sha256": "c0223e5e1ecbfe859d6c7a01b31236fc4acb52a8f5aa3ed83a7a23f027037be0",
+      "format": "KVT1",
+      "contentEncoding": "identity",
+      "projection": {
+        "type": "local",
+        "zSign": 1,
+        "originLonDeg": 0,
+        "originLatDeg": 0,
+        "altOffsetM": 0
+      },
+      "boundsM": [
+        -16384,
+        16384,
+        -12288,
+        20480
+      ],
+      "levels": 7,
+      "rootCols": 1,
+      "rootRows": 1,
+      "tiles": 5461,
+      "indexBytes": 218632
+    },
+    {
+      "key": "avg_football_field_ground",
+      "expectedId": "avg_football_field_ground",
+      "quality": "full",
+      "url": "https://suzumiyaharuhi719.github.io/kobe-ground-2/terrain/avg_football_field_ground.kvt.gz",
+      "bytes": 7885984,
+      "sha256": "a965ef938e2b13266dfdb607e028b062fb126213be37353cdd4b1b10460b2db4",
+      "format": "KVT1",
+      "contentEncoding": "identity",
+      "projection": {
+        "type": "local",
+        "zSign": 1,
+        "originLonDeg": 0,
+        "originLatDeg": 0,
+        "altOffsetM": 0
+      },
+      "boundsM": [
+        -1530,
+        1190,
+        -1190,
+        1530
+      ],
+      "levels": 7,
+      "rootCols": 1,
+      "rootRows": 1,
+      "tiles": 5461,
+      "indexBytes": 218632
+    },
+    {
+      "key": "avg_korea_lake_ground",
+      "expectedId": "avg_korea_lake_ground",
+      "quality": "full",
+      "url": "https://suzumiyaharuhi719.github.io/kobe-ground-2/terrain/avg_korea_lake_ground.kvt.gz",
+      "bytes": 18772488,
+      "sha256": "a741d860dd722a76560be5092617863e44508338749a5e836b118750b89d0281",
+      "format": "KVT1",
+      "contentEncoding": "identity",
+      "projection": {
+        "type": "local",
+        "zSign": 1,
+        "originLonDeg": 0,
+        "originLatDeg": 0,
+        "altOffsetM": 0
+      },
+      "boundsM": [
+        -8192,
+        8192,
+        -6144,
+        10240
+      ],
+      "levels": 7,
+      "rootCols": 1,
+      "rootRows": 1,
+      "tiles": 5461,
+      "indexBytes": 218632
+    },
+    {
+      "key": "avg_maginot_rework_ground",
+      "expectedId": "avg_maginot_rework_ground",
+      "quality": "full",
+      "url": "https://suzumiyaharuhi719.github.io/kobe-ground-2/terrain/avg_maginot_rework_ground.kvt.gz",
+      "bytes": 18414328,
+      "sha256": "b3f63ad27526c9f567d8d375a6539e77a48e9c1e9efeaddf07ea56862948b4cd",
+      "format": "KVT1",
+      "contentEncoding": "identity",
+      "projection": {
+        "type": "local",
+        "zSign": 1,
+        "originLonDeg": 0,
+        "originLatDeg": 0,
+        "altOffsetM": 0
+      },
+      "boundsM": [
+        -8192,
+        8192,
+        -6144,
+        10240
+      ],
+      "levels": 7,
+      "rootCols": 1,
+      "rootRows": 1,
+      "tiles": 5461,
+      "indexBytes": 218632
+    },
+    {
+      "key": "avg_nuclear_incident_ground",
+      "expectedId": "avg_nuclear_incident_ground",
+      "quality": "full",
+      "url": "https://suzumiyaharuhi719.github.io/kobe-ground-2/terrain/avg_nuclear_incident_ground.kvt.gz",
+      "bytes": 17941680,
+      "sha256": "22b7f45cc13c89256ffb3d33b91b2ab25c5d06d970f1301665141631eada8833",
+      "format": "KVT1",
+      "contentEncoding": "identity",
+      "projection": {
+        "type": "local",
+        "zSign": 1,
+        "originLonDeg": 0,
+        "originLatDeg": 0,
+        "altOffsetM": 0
+      },
+      "boundsM": [
+        -16384,
+        16384,
+        -12288,
+        20480
+      ],
+      "levels": 7,
+      "rootCols": 1,
+      "rootRows": 1,
+      "tiles": 5461,
+      "indexBytes": 218632
+    },
+    {
+      "key": "avg_training_ground_ground",
+      "expectedId": "avg_training_ground_ground",
+      "quality": "full",
+      "url": "https://suzumiyaharuhi719.github.io/kobe-ground-2/terrain/avg_training_ground_ground.kvt.gz",
+      "bytes": 17041944,
+      "sha256": "a1c8f51824fc723efac35424f914b4c31b2bdfa0679741de8746b01e3cfd061c",
+      "format": "KVT1",
+      "contentEncoding": "identity",
+      "projection": {
+        "type": "local",
+        "zSign": 1,
+        "originLonDeg": 0,
+        "originLatDeg": 0,
+        "altOffsetM": 0
+      },
+      "boundsM": [
+        -16384,
+        16384,
+        -12288,
+        20480
       ],
       "levels": 7,
       "rootCols": 1,
