@@ -72,314 +72,6 @@
       "indexBytes": 6992
     },
     {
-      "key": "air_mysterious_valley",
-      "expectedId": "air_mysterious_valley",
-      "quality": "tactical",
-      "url": "https://suzumiyaharuhi719.github.io/kobe-assets-1/air_mysterious_valley.kvt.gz",
-      "bytes": 4484112,
-      "sha256": "6855fe3916ea274fcc5f32619435379d69d3bc0d4d13ebc06026b207d45cfbba",
-      "format": "KVT1",
-      "contentEncoding": "identity",
-      "projection": {
-        "type": "local",
-        "zSign": 1,
-        "originLonDeg": -106,
-        "originLatDeg": -6,
-        "altOffsetM": 0
-      },
-      "boundsM": [
-        -65536,
-        65536,
-        -65536,
-        65536
-      ],
-      "levels": 3,
-      "rootCols": 1,
-      "rootRows": 1,
-      "tiles": 21,
-      "indexBytes": 1032
-    },
-    {
-      "key": "air_vietnam",
-      "expectedId": "air_vietnam",
-      "quality": "tactical",
-      "url": "https://suzumiyaharuhi719.github.io/kobe-assets-1/air_vietnam.kvt.gz",
-      "bytes": 5065344,
-      "sha256": "d67f219ac601cd157dc3a415109fa0aeeb20ba590c25d7cc6bb0e3a94d9fccff",
-      "format": "KVT1",
-      "contentEncoding": "identity",
-      "projection": {
-        "type": "local",
-        "zSign": 1,
-        "originLonDeg": -121,
-        "originLatDeg": -9,
-        "altOffsetM": 0
-      },
-      "boundsM": [
-        -65536,
-        65536,
-        -65536,
-        65536
-      ],
-      "levels": 3,
-      "rootCols": 1,
-      "rootRows": 1,
-      "tiles": 21,
-      "indexBytes": 1032
-    },
-    {
-      "key": "spain",
-      "expectedId": "spain",
-      "quality": "tactical",
-      "url": "https://suzumiyaharuhi719.github.io/kobe-assets-1/spain.kvt.gz",
-      "bytes": 4813664,
-      "sha256": "479d08d0959838060b2409c35ca7c0d9ed93cb13c42b7d61719fe6202a778743",
-      "format": "KVT1",
-      "contentEncoding": "identity",
-      "projection": {
-        "type": "local",
-        "zSign": 1,
-        "originLonDeg": -109,
-        "originLatDeg": -9,
-        "altOffsetM": 0
-      },
-      "boundsM": [
-        -65536,
-        65536,
-        -65536,
-        65536
-      ],
-      "levels": 3,
-      "rootCols": 1,
-      "rootRows": 1,
-      "tiles": 21,
-      "indexBytes": 1032
-    },
-    {
-      "key": "air_afghan",
-      "expectedId": "air_afghan",
-      "quality": "tactical",
-      "url": "https://suzumiyaharuhi719.github.io/kobe-assets-1/air_afghan.kvt.gz",
-      "bytes": 5300216,
-      "sha256": "8f279817587499cb71bd17f8b3c81747cd0985e45d781af3973cc653ec78e504",
-      "format": "KVT1",
-      "contentEncoding": "identity",
-      "projection": {
-        "type": "local",
-        "zSign": 1,
-        "originLonDeg": -124,
-        "originLatDeg": -6,
-        "altOffsetM": 0
-      },
-      "boundsM": [
-        -65536,
-        65536,
-        -65536,
-        65536
-      ],
-      "levels": 3,
-      "rootCols": 1,
-      "rootRows": 1,
-      "tiles": 21,
-      "indexBytes": 1032
-    },
-    {
-      "key": "air_smolensk",
-      "expectedId": "air_smolensk",
-      "quality": "tactical",
-      "url": "https://suzumiyaharuhi719.github.io/kobe-assets-1/air_smolensk.kvt.gz",
-      "bytes": 5034072,
-      "sha256": "9d005926942bc67c340f27416fb77761f06d9280297e38560e6ad03ef6f64b8c",
-      "format": "KVT1",
-      "contentEncoding": "identity",
-      "projection": {
-        "type": "local",
-        "zSign": 1,
-        "originLonDeg": -97,
-        "originLatDeg": -6,
-        "altOffsetM": 0
-      },
-      "boundsM": [
-        -65536,
-        65536,
-        -65536,
-        65536
-      ],
-      "levels": 3,
-      "rootCols": 1,
-      "rootRows": 1,
-      "tiles": 21,
-      "indexBytes": 1032
-    },
-    {
-      "key": "air_south_eastern_city",
-      "expectedId": "air_south_eastern_city",
-      "quality": "tactical",
-      "url": "https://suzumiyaharuhi719.github.io/kobe-assets-1/air_south_eastern_city.kvt.gz",
-      "bytes": 4231384,
-      "sha256": "aaf0d21bc2e023dd96324d69918edd4329667ffb874911ddc73edc530c767160",
-      "format": "KVT1",
-      "contentEncoding": "identity",
-      "projection": {
-        "type": "local",
-        "zSign": 1,
-        "originLonDeg": -94,
-        "originLatDeg": -6,
-        "altOffsetM": 0
-      },
-      "boundsM": [
-        -65536,
-        65536,
-        -65536,
-        65536
-      ],
-      "levels": 3,
-      "rootCols": 1,
-      "rootRows": 1,
-      "tiles": 21,
-      "indexBytes": 1032
-    },
-    {
-      "key": "air_israel",
-      "expectedId": "air_israel",
-      "quality": "tactical",
-      "url": "https://suzumiyaharuhi719.github.io/kobe-assets-1/air_israel.kvt.gz",
-      "bytes": 3992592,
-      "sha256": "a5b920a4faf27191507db93bb0ad6c972b9a5383880cbc5c18a7d9e54a2f7926",
-      "format": "KVT1",
-      "contentEncoding": "identity",
-      "projection": {
-        "type": "local",
-        "zSign": 1,
-        "originLonDeg": -112,
-        "originLatDeg": -6,
-        "altOffsetM": 0
-      },
-      "boundsM": [
-        -65536,
-        65536,
-        -65536,
-        65536
-      ],
-      "levels": 3,
-      "rootCols": 1,
-      "rootRows": 1,
-      "tiles": 21,
-      "indexBytes": 1032
-    },
-    {
-      "key": "air_falklands",
-      "expectedId": "air_falklands",
-      "quality": "tactical",
-      "url": "https://suzumiyaharuhi719.github.io/kobe-assets-1/air_falklands.kvt.gz",
-      "bytes": 4240728,
-      "sha256": "753c5ba7960a62788150e86e3c4d2ad236596788f045e64f3ae8e932bcc24e4b",
-      "format": "KVT1",
-      "contentEncoding": "identity",
-      "projection": {
-        "type": "local",
-        "zSign": 1,
-        "originLonDeg": -118,
-        "originLatDeg": -6,
-        "altOffsetM": 0
-      },
-      "boundsM": [
-        -65536,
-        65536,
-        -65536,
-        65536
-      ],
-      "levels": 3,
-      "rootCols": 1,
-      "rootRows": 1,
-      "tiles": 21,
-      "indexBytes": 1032
-    },
-    {
-      "key": "avg_northern_india",
-      "expectedId": "avg_northern_india",
-      "quality": "tactical",
-      "url": "https://suzumiyaharuhi719.github.io/kobe-assets-1/avg_northern_india.kvt.gz",
-      "bytes": 4415712,
-      "sha256": "6720175644c59f550eeb6a618d044fcb1867d246800aed7c92a23b252543fcb5",
-      "format": "KVT1",
-      "contentEncoding": "identity",
-      "projection": {
-        "type": "local",
-        "zSign": 1,
-        "originLonDeg": -115,
-        "originLatDeg": -9,
-        "altOffsetM": 0
-      },
-      "boundsM": [
-        -65536,
-        65536,
-        -65536,
-        65536
-      ],
-      "levels": 3,
-      "rootCols": 1,
-      "rootRows": 1,
-      "tiles": 21,
-      "indexBytes": 1032
-    },
-    {
-      "key": "avg_egypt_sinai",
-      "expectedId": "avg_egypt_sinai",
-      "quality": "tactical",
-      "url": "https://suzumiyaharuhi719.github.io/kobe-assets-1/avg_egypt_sinai.kvt.gz",
-      "bytes": 4744488,
-      "sha256": "c6e984605f9f0b8a1a0418e3f72ec22898933fab8a487ffbb0ce49b5859f8930",
-      "format": "KVT1",
-      "contentEncoding": "identity",
-      "projection": {
-        "type": "local",
-        "zSign": 1,
-        "originLonDeg": -118,
-        "originLatDeg": -9,
-        "altOffsetM": 0
-      },
-      "boundsM": [
-        -65536,
-        65536,
-        -65536,
-        65536
-      ],
-      "levels": 3,
-      "rootCols": 1,
-      "rootRows": 1,
-      "tiles": 21,
-      "indexBytes": 1032
-    },
-    {
-      "key": "moscow",
-      "expectedId": "moscow",
-      "quality": "tactical",
-      "url": "https://suzumiyaharuhi719.github.io/kobe-assets-1/moscow.kvt.gz",
-      "bytes": 4503136,
-      "sha256": "ce9a0cbfeab9654eb562c2ef6092be9560d16daa53d5dcb8ce419e98e175f375",
-      "format": "KVT1",
-      "contentEncoding": "identity",
-      "projection": {
-        "type": "local",
-        "zSign": 1,
-        "originLonDeg": -112,
-        "originLatDeg": -9,
-        "altOffsetM": 0
-      },
-      "boundsM": [
-        -65536,
-        65536,
-        -65536,
-        65536
-      ],
-      "levels": 3,
-      "rootCols": 1,
-      "rootRows": 1,
-      "tiles": 21,
-      "indexBytes": 1032
-    },
-    {
       "key": "air_southeastern_cliffs",
       "expectedId": "air_southeastern_cliffs",
       "quality": "tactical",
@@ -518,6 +210,1098 @@
       "rootRows": 1,
       "tiles": 21,
       "indexBytes": 1032
+    },
+    {
+      "key": "korea",
+      "expectedId": "korea",
+      "quality": "tactical",
+      "url": "https://suzumiyaharuhi719.github.io/kobe-assets-1/korea.kvt.gz",
+      "bytes": 5148304,
+      "sha256": "b9e3bec836bea15e47c6b90ad8f88957389917cc06d7352fbad35bacf0a1020f",
+      "format": "KVT1",
+      "contentEncoding": "identity",
+      "projection": {
+        "type": "local",
+        "zSign": 1,
+        "originLonDeg": -112,
+        "originLatDeg": -12,
+        "altOffsetM": 0
+      },
+      "boundsM": [
+        -32768,
+        32768,
+        -32768,
+        32768
+      ],
+      "levels": 3,
+      "rootCols": 1,
+      "rootRows": 1,
+      "tiles": 21,
+      "indexBytes": 1032
+    },
+    {
+      "key": "avg_eastern_europe",
+      "expectedId": "avg_eastern_europe",
+      "quality": "tactical",
+      "url": "https://suzumiyaharuhi719.github.io/kobe-assets-1/avg_eastern_europe.kvt.gz",
+      "bytes": 4633144,
+      "sha256": "780663b9c57f539ec2db4887f10a5c76be808ebd714c8c740abc4e5eabe078f7",
+      "format": "KVT1",
+      "contentEncoding": "identity",
+      "projection": {
+        "type": "local",
+        "zSign": 1,
+        "originLonDeg": -97,
+        "originLatDeg": -9,
+        "altOffsetM": 0
+      },
+      "boundsM": [
+        -32768,
+        32768,
+        -32768,
+        32768
+      ],
+      "levels": 3,
+      "rootCols": 1,
+      "rootRows": 1,
+      "tiles": 21,
+      "indexBytes": 1032
+    },
+    {
+      "key": "kursk",
+      "expectedId": "kursk",
+      "quality": "tactical",
+      "url": "https://suzumiyaharuhi719.github.io/kobe-assets-1/kursk.kvt.gz",
+      "bytes": 4710592,
+      "sha256": "cda72bcb7913e28e9a0a2379ddb26b01c2adc40defdd60f08fb09ebe2c7b669b",
+      "format": "KVT1",
+      "contentEncoding": "identity",
+      "projection": {
+        "type": "local",
+        "zSign": 1,
+        "originLonDeg": -109,
+        "originLatDeg": -12,
+        "altOffsetM": 0
+      },
+      "boundsM": [
+        -32768,
+        32768,
+        -32768,
+        32768
+      ],
+      "levels": 3,
+      "rootCols": 1,
+      "rootRows": 1,
+      "tiles": 21,
+      "indexBytes": 1032
+    },
+    {
+      "key": "avn_peleliu",
+      "expectedId": "avn_peleliu",
+      "quality": "tactical",
+      "url": "https://suzumiyaharuhi719.github.io/kobe-assets-1/avn_peleliu.kvt.gz",
+      "bytes": 4323448,
+      "sha256": "c29594204f22b548978f4ee9b35a6f165f565f0d9e6ec7f060f72d6f0ef5da60",
+      "format": "KVT1",
+      "contentEncoding": "identity",
+      "projection": {
+        "type": "local",
+        "zSign": 1,
+        "originLonDeg": -115,
+        "originLatDeg": -12,
+        "altOffsetM": 0
+      },
+      "boundsM": [
+        -32768,
+        32768,
+        -32768,
+        32768
+      ],
+      "levels": 3,
+      "rootCols": 1,
+      "rootRows": 1,
+      "tiles": 21,
+      "indexBytes": 1032
+    },
+    {
+      "key": "arcade_canyon_snow",
+      "expectedId": "arcade_canyon_snow",
+      "quality": "tactical",
+      "url": "https://suzumiyaharuhi719.github.io/kobe-assets-1/arcade_canyon_snow.kvt.gz",
+      "bytes": 4716248,
+      "sha256": "d802b71e9e39ec6be7ece417b13ff21ad98483ffdd4c17ba9153e7f458137e9a",
+      "format": "KVT1",
+      "contentEncoding": "identity",
+      "projection": {
+        "type": "local",
+        "zSign": 1,
+        "originLonDeg": -103,
+        "originLatDeg": -9,
+        "altOffsetM": 0
+      },
+      "boundsM": [
+        -16384,
+        16384,
+        -16384,
+        16384
+      ],
+      "levels": 3,
+      "rootCols": 1,
+      "rootRows": 1,
+      "tiles": 21,
+      "indexBytes": 1032
+    },
+    {
+      "key": "arcade_phiphi_crater",
+      "expectedId": "arcade_phiphi_crater",
+      "quality": "tactical",
+      "url": "https://suzumiyaharuhi719.github.io/kobe-assets-1/arcade_phiphi_crater.kvt.gz",
+      "bytes": 4756136,
+      "sha256": "6e355768c469290fb285c13b03312b57d15d1cc38676583b44f2ae3aad9a6680",
+      "format": "KVT1",
+      "contentEncoding": "identity",
+      "projection": {
+        "type": "local",
+        "zSign": 1,
+        "originLonDeg": -100,
+        "originLatDeg": -9,
+        "altOffsetM": 0
+      },
+      "boundsM": [
+        -16384,
+        16384,
+        -16384,
+        16384
+      ],
+      "levels": 3,
+      "rootCols": 1,
+      "rootRows": 1,
+      "tiles": 21,
+      "indexBytes": 1032
+    },
+    {
+      "key": "norway",
+      "expectedId": "norway",
+      "quality": "tactical",
+      "url": "https://suzumiyaharuhi719.github.io/kobe-assets-1/norway.kvt.gz",
+      "bytes": 4428424,
+      "sha256": "2610fdd37b12d300cf3ea7302c2082120a7d15686d13810b2ca28e1fb82708c6",
+      "format": "KVT1",
+      "contentEncoding": "identity",
+      "projection": {
+        "type": "local",
+        "zSign": 1,
+        "originLonDeg": -106,
+        "originLatDeg": -12,
+        "altOffsetM": 0
+      },
+      "boundsM": [
+        -98304,
+        65536,
+        -65536,
+        65536
+      ],
+      "levels": 3,
+      "rootCols": 1,
+      "rootRows": 1,
+      "tiles": 21,
+      "indexBytes": 1032
+    },
+    {
+      "key": "avg_red_desert",
+      "expectedId": "avg_red_desert",
+      "quality": "tactical",
+      "url": "https://suzumiyaharuhi719.github.io/kobe-assets-1/avg_red_desert.kvt.gz",
+      "bytes": 4564152,
+      "sha256": "2590a9104f2b9881caac51fc27eaca3947c6749d5ea0d9cc9069540af636065e",
+      "format": "KVT1",
+      "contentEncoding": "identity",
+      "projection": {
+        "type": "local",
+        "zSign": 1,
+        "originLonDeg": -124,
+        "originLatDeg": -12,
+        "altOffsetM": 0
+      },
+      "boundsM": [
+        -32768,
+        32768,
+        -32768,
+        32768
+      ],
+      "levels": 3,
+      "rootCols": 1,
+      "rootRows": 1,
+      "tiles": 21,
+      "indexBytes": 1032
+    },
+    {
+      "key": "avn_japan",
+      "expectedId": "avn_japan",
+      "quality": "tactical",
+      "url": "https://suzumiyaharuhi719.github.io/kobe-assets-1/avn_japan.kvt.gz",
+      "bytes": 4420664,
+      "sha256": "086f359c09b65c2a803fa111880461c984c1e42387cc3cf9a4433936bcbd1db0",
+      "format": "KVT1",
+      "contentEncoding": "identity",
+      "projection": {
+        "type": "local",
+        "zSign": 1,
+        "originLonDeg": -121,
+        "originLatDeg": -12,
+        "altOffsetM": 0
+      },
+      "boundsM": [
+        -32768,
+        32768,
+        -32768,
+        32768
+      ],
+      "levels": 3,
+      "rootCols": 1,
+      "rootRows": 1,
+      "tiles": 21,
+      "indexBytes": 1032
+    },
+    {
+      "key": "air_equatorial_island",
+      "expectedId": "air_equatorial_island",
+      "quality": "tactical",
+      "url": "https://suzumiyaharuhi719.github.io/kobe-assets-1/air_equatorial_island.kvt.gz",
+      "bytes": 3601376,
+      "sha256": "fab6bdeaca626bebe965d84741b556c9f979caa7220bd23c903661211c6b428c",
+      "format": "KVT1",
+      "contentEncoding": "identity",
+      "projection": {
+        "type": "local",
+        "zSign": 1,
+        "originLonDeg": -106,
+        "originLatDeg": -9,
+        "altOffsetM": 0
+      },
+      "boundsM": [
+        -65536,
+        65536,
+        -65536,
+        65536
+      ],
+      "levels": 3,
+      "rootCols": 1,
+      "rootRows": 1,
+      "tiles": 21,
+      "indexBytes": 1032
+    },
+    {
+      "key": "avg_korea_lake",
+      "expectedId": "avg_korea_lake",
+      "quality": "tactical",
+      "url": "https://suzumiyaharuhi719.github.io/kobe-assets-1/avg_korea_lake.kvt.gz",
+      "bytes": 4355128,
+      "sha256": "bca6a05b95d4c328904cb8403012697fbd722e3ba65c7be3e1b5d09bc424bdc2",
+      "format": "KVT1",
+      "contentEncoding": "identity",
+      "projection": {
+        "type": "local",
+        "zSign": 1,
+        "originLonDeg": -94,
+        "originLatDeg": -9,
+        "altOffsetM": 0
+      },
+      "boundsM": [
+        -32768,
+        32768,
+        -32768,
+        32768
+      ],
+      "levels": 3,
+      "rootCols": 1,
+      "rootRows": 1,
+      "tiles": 21,
+      "indexBytes": 1032
+    },
+    {
+      "key": "avn_norway_islands",
+      "expectedId": "avn_norway_islands",
+      "quality": "tactical",
+      "url": "https://suzumiyaharuhi719.github.io/kobe-assets-1/avn_norway_islands.kvt.gz",
+      "bytes": 4305416,
+      "sha256": "88318019da5540ab2a8686e14446e506613dcfa141122a60264eaf76c0565eed",
+      "format": "KVT1",
+      "contentEncoding": "identity",
+      "projection": {
+        "type": "local",
+        "zSign": 1,
+        "originLonDeg": -118,
+        "originLatDeg": -12,
+        "altOffsetM": 0
+      },
+      "boundsM": [
+        -32768,
+        32768,
+        -32768,
+        32768
+      ],
+      "levels": 3,
+      "rootCols": 1,
+      "rootRows": 1,
+      "tiles": 21,
+      "indexBytes": 1032
+    },
+    {
+      "key": "mozdok",
+      "expectedId": "mozdok",
+      "quality": "tactical",
+      "url": "https://suzumiyaharuhi719.github.io/kobe-assets-1/mozdok.kvt.gz",
+      "bytes": 4339736,
+      "sha256": "8241bd7b2acb62ec3f429221d9f5f53da139253b88d3f4bf82c0c70c0094bb94",
+      "format": "KVT1",
+      "contentEncoding": "identity",
+      "projection": {
+        "type": "local",
+        "zSign": 1,
+        "originLonDeg": -118,
+        "originLatDeg": -18,
+        "altOffsetM": 0
+      },
+      "boundsM": [
+        -32768,
+        32768,
+        -32768,
+        32768
+      ],
+      "levels": 3,
+      "rootCols": 1,
+      "rootRows": 1,
+      "tiles": 21,
+      "indexBytes": 1032
+    },
+    {
+      "key": "arcade_rice_terraces",
+      "expectedId": "arcade_rice_terraces",
+      "quality": "tactical",
+      "url": "https://suzumiyaharuhi719.github.io/kobe-assets-1/arcade_rice_terraces.kvt.gz",
+      "bytes": 4621880,
+      "sha256": "6c1d2cae4a427d5e12efefceb25d840e75a8982330c4a914ff5e6f238664da79",
+      "format": "KVT1",
+      "contentEncoding": "identity",
+      "projection": {
+        "type": "local",
+        "zSign": 1,
+        "originLonDeg": -97,
+        "originLatDeg": -18,
+        "altOffsetM": 0
+      },
+      "boundsM": [
+        -16384,
+        16384,
+        -16384,
+        16384
+      ],
+      "levels": 3,
+      "rootCols": 1,
+      "rootRows": 1,
+      "tiles": 21,
+      "indexBytes": 1032
+    },
+    {
+      "key": "korsun",
+      "expectedId": "korsun",
+      "quality": "tactical",
+      "url": "https://suzumiyaharuhi719.github.io/kobe-assets-1/korsun.kvt.gz",
+      "bytes": 4773360,
+      "sha256": "859ae81f2a647c3d1f4a8056516085cdf906735fdf2e0ecfafab59e74e65da6a",
+      "format": "KVT1",
+      "contentEncoding": "identity",
+      "projection": {
+        "type": "local",
+        "zSign": 1,
+        "originLonDeg": -97,
+        "originLatDeg": -15,
+        "altOffsetM": 0
+      },
+      "boundsM": [
+        -32768,
+        32768,
+        -32768,
+        32768
+      ],
+      "levels": 3,
+      "rootCols": 1,
+      "rootRows": 1,
+      "tiles": 21,
+      "indexBytes": 1032
+    },
+    {
+      "key": "avg_rheinland",
+      "expectedId": "avg_rheinland",
+      "quality": "tactical",
+      "url": "https://suzumiyaharuhi719.github.io/kobe-assets-1/avg_rheinland.kvt.gz",
+      "bytes": 4901080,
+      "sha256": "e9965f68e5da7caeacd566e09c45496483cbe4591f631e63126b5561b115dc04",
+      "format": "KVT1",
+      "contentEncoding": "identity",
+      "projection": {
+        "type": "local",
+        "zSign": 1,
+        "originLonDeg": -94,
+        "originLatDeg": -18,
+        "altOffsetM": 0
+      },
+      "boundsM": [
+        -32768,
+        32768,
+        -33792,
+        31744
+      ],
+      "levels": 3,
+      "rootCols": 1,
+      "rootRows": 1,
+      "tiles": 21,
+      "indexBytes": 1032
+    },
+    {
+      "key": "krymsk",
+      "expectedId": "krymsk",
+      "quality": "tactical",
+      "url": "https://suzumiyaharuhi719.github.io/kobe-assets-1/krymsk.kvt.gz",
+      "bytes": 4361144,
+      "sha256": "9baacb28cdb452ade387dfaed06cfcdeb4b6fe5fb9c643d3e5d6b6435f461c0c",
+      "format": "KVT1",
+      "contentEncoding": "identity",
+      "projection": {
+        "type": "local",
+        "zSign": 1,
+        "originLonDeg": -94,
+        "originLatDeg": -15,
+        "altOffsetM": 0
+      },
+      "boundsM": [
+        -32768,
+        32768,
+        -32768,
+        32768
+      ],
+      "levels": 3,
+      "rootCols": 1,
+      "rootRows": 1,
+      "tiles": 21,
+      "indexBytes": 1032
+    },
+    {
+      "key": "bulge",
+      "expectedId": "bulge",
+      "quality": "tactical",
+      "url": "https://suzumiyaharuhi719.github.io/kobe-assets-1/bulge.kvt.gz",
+      "bytes": 4966656,
+      "sha256": "8350529bcbca347893395bde5a491ae02fdfb4a9d39c577f1591f1f496bccf2a",
+      "format": "KVT1",
+      "contentEncoding": "identity",
+      "projection": {
+        "type": "local",
+        "zSign": 1,
+        "originLonDeg": -115,
+        "originLatDeg": -15,
+        "altOffsetM": 0
+      },
+      "boundsM": [
+        -32768,
+        32768,
+        -32768,
+        32768
+      ],
+      "levels": 3,
+      "rootCols": 1,
+      "rootRows": 1,
+      "tiles": 21,
+      "indexBytes": 1032
+    },
+    {
+      "key": "berlin",
+      "expectedId": "berlin",
+      "quality": "tactical",
+      "url": "https://suzumiyaharuhi719.github.io/kobe-assets-1/berlin.kvt.gz",
+      "bytes": 4977024,
+      "sha256": "e9761a365e0fb56218f62c6c40032682e69d73a3e7360d0cad9537b2b83b5169",
+      "format": "KVT1",
+      "contentEncoding": "identity",
+      "projection": {
+        "type": "local",
+        "zSign": 1,
+        "originLonDeg": -121,
+        "originLatDeg": -15,
+        "altOffsetM": 0
+      },
+      "boundsM": [
+        -32768,
+        32768,
+        -32768,
+        32768
+      ],
+      "levels": 3,
+      "rootCols": 1,
+      "rootRows": 1,
+      "tiles": 21,
+      "indexBytes": 1032
+    },
+    {
+      "key": "air_africa_desert",
+      "expectedId": "air_africa_desert",
+      "quality": "tactical",
+      "url": "https://suzumiyaharuhi719.github.io/kobe-assets-1/air_africa_desert.kvt.gz",
+      "bytes": 4553528,
+      "sha256": "457549d58a83f6fa2e9c9f582a0ba9367b3d58d087d14353fd6435027d539855",
+      "format": "KVT1",
+      "contentEncoding": "identity",
+      "projection": {
+        "type": "local",
+        "zSign": 1,
+        "originLonDeg": -103,
+        "originLatDeg": -12,
+        "altOffsetM": 0
+      },
+      "boundsM": [
+        -32768,
+        32768,
+        -32768,
+        32768
+      ],
+      "levels": 3,
+      "rootCols": 1,
+      "rootRows": 1,
+      "tiles": 21,
+      "indexBytes": 1032
+    },
+    {
+      "key": "hurtgen",
+      "expectedId": "hurtgen",
+      "quality": "tactical",
+      "url": "https://suzumiyaharuhi719.github.io/kobe-assets-1/hurtgen.kvt.gz",
+      "bytes": 4452800,
+      "sha256": "377043dc953e399ebbd5accee22d9ccfecc2eded9199418f7df9205f48776c40",
+      "format": "KVT1",
+      "contentEncoding": "identity",
+      "projection": {
+        "type": "local",
+        "zSign": 1,
+        "originLonDeg": -106,
+        "originLatDeg": -15,
+        "altOffsetM": 0
+      },
+      "boundsM": [
+        -32768,
+        32768,
+        -32768,
+        32768
+      ],
+      "levels": 3,
+      "rootCols": 1,
+      "rootRows": 1,
+      "tiles": 21,
+      "indexBytes": 1032
+    },
+    {
+      "key": "sicily",
+      "expectedId": "sicily",
+      "quality": "tactical",
+      "url": "https://suzumiyaharuhi719.github.io/kobe-assets-1/sicily.kvt.gz",
+      "bytes": 4980704,
+      "sha256": "d41c862d644c9a2554c49f4b1d6e10db7b52cd4e02b10c979133753929fcd590",
+      "format": "KVT1",
+      "contentEncoding": "identity",
+      "projection": {
+        "type": "local",
+        "zSign": 1,
+        "originLonDeg": -109,
+        "originLatDeg": -18,
+        "altOffsetM": 0
+      },
+      "boundsM": [
+        -32768,
+        32768,
+        -32768,
+        32768
+      ],
+      "levels": 3,
+      "rootCols": 1,
+      "rootRows": 1,
+      "tiles": 21,
+      "indexBytes": 1032
+    },
+    {
+      "key": "mozdok_winter",
+      "expectedId": "mozdok_winter",
+      "quality": "tactical",
+      "url": "https://suzumiyaharuhi719.github.io/kobe-assets-1/mozdok_winter.kvt.gz",
+      "bytes": 4433696,
+      "sha256": "d73b2b15e647ef8a9025b6842ccd245650fe49867c5a5f0eb222aa06c4b997f7",
+      "format": "KVT1",
+      "contentEncoding": "identity",
+      "projection": {
+        "type": "local",
+        "zSign": 1,
+        "originLonDeg": -124,
+        "originLatDeg": -21,
+        "altOffsetM": 0
+      },
+      "boundsM": [
+        -32768,
+        32768,
+        -32768,
+        32768
+      ],
+      "levels": 3,
+      "rootCols": 1,
+      "rootRows": 1,
+      "tiles": 21,
+      "indexBytes": 1032
+    },
+    {
+      "key": "zhengzhou",
+      "expectedId": "zhengzhou",
+      "quality": "tactical",
+      "url": "https://suzumiyaharuhi719.github.io/kobe-assets-1/zhengzhou.kvt.gz",
+      "bytes": 4191776,
+      "sha256": "394d2f43c21be5654db3cc67198ccebf4893cce8ed1ebef5856d79f440ec1a8a",
+      "format": "KVT1",
+      "contentEncoding": "identity",
+      "projection": {
+        "type": "local",
+        "zSign": 1,
+        "originLonDeg": -100,
+        "originLatDeg": -18,
+        "altOffsetM": 0
+      },
+      "boundsM": [
+        -32768,
+        32768,
+        -32768,
+        32768
+      ],
+      "levels": 3,
+      "rootCols": 1,
+      "rootRows": 1,
+      "tiles": 21,
+      "indexBytes": 1032
+    },
+    {
+      "key": "stalingrad_w",
+      "expectedId": "stalingrad_w",
+      "quality": "tactical",
+      "url": "https://suzumiyaharuhi719.github.io/kobe-assets-1/stalingrad_w.kvt.gz",
+      "bytes": 4667352,
+      "sha256": "8d51e7111ba6ec446ec194768137dfefe20fb8be26102fde180e386c61ca378a",
+      "format": "KVT1",
+      "contentEncoding": "identity",
+      "projection": {
+        "type": "local",
+        "zSign": 1,
+        "originLonDeg": -121,
+        "originLatDeg": -21,
+        "altOffsetM": 0
+      },
+      "boundsM": [
+        -32768,
+        32768,
+        -32768,
+        32768
+      ],
+      "levels": 3,
+      "rootCols": 1,
+      "rootRows": 1,
+      "tiles": 21,
+      "indexBytes": 1032
+    },
+    {
+      "key": "tunisia",
+      "expectedId": "tunisia",
+      "quality": "tactical",
+      "url": "https://suzumiyaharuhi719.github.io/kobe-assets-1/tunisia.kvt.gz",
+      "bytes": 4466504,
+      "sha256": "c096807f15859b38b8f232920a07fbc2cd60d637f20a1a300b8de1a467bfc874",
+      "format": "KVT1",
+      "contentEncoding": "identity",
+      "projection": {
+        "type": "local",
+        "zSign": 1,
+        "originLonDeg": -103,
+        "originLatDeg": -18,
+        "altOffsetM": 0
+      },
+      "boundsM": [
+        -32768,
+        32768,
+        -32768,
+        32768
+      ],
+      "levels": 3,
+      "rootCols": 1,
+      "rootRows": 1,
+      "tiles": 21,
+      "indexBytes": 1032
+    },
+    {
+      "key": "khalkhin_gol",
+      "expectedId": "khalkhin_gol",
+      "quality": "tactical",
+      "url": "https://suzumiyaharuhi719.github.io/kobe-assets-1/khalkhin_gol.kvt.gz",
+      "bytes": 4810672,
+      "sha256": "2eb45a1ddd49c4c7bb8f183b2325eea9057063a0db830c8d2e35529af0b4e360",
+      "format": "KVT1",
+      "contentEncoding": "identity",
+      "projection": {
+        "type": "local",
+        "zSign": 1,
+        "originLonDeg": -100,
+        "originLatDeg": -15,
+        "altOffsetM": 0
+      },
+      "boundsM": [
+        -32768,
+        32768,
+        -32768,
+        32768
+      ],
+      "levels": 3,
+      "rootCols": 1,
+      "rootRows": 1,
+      "tiles": 21,
+      "indexBytes": 1032
+    },
+    {
+      "key": "air_ladoga",
+      "expectedId": "air_ladoga",
+      "quality": "tactical",
+      "url": "https://suzumiyaharuhi719.github.io/kobe-assets-1/air_ladoga.kvt.gz",
+      "bytes": 4416464,
+      "sha256": "6cd6e68f5713c95f23849b9d61aded7be93150cb04c7060bb30298e2d2c8086f",
+      "format": "KVT1",
+      "contentEncoding": "identity",
+      "projection": {
+        "type": "local",
+        "zSign": 1,
+        "originLonDeg": -97,
+        "originLatDeg": -12,
+        "altOffsetM": 0
+      },
+      "boundsM": [
+        -32768,
+        32768,
+        -32768,
+        32768
+      ],
+      "levels": 3,
+      "rootCols": 1,
+      "rootRows": 1,
+      "tiles": 21,
+      "indexBytes": 1032
+    },
+    {
+      "key": "air_mysterious_valley",
+      "expectedId": "air_mysterious_valley",
+      "quality": "full",
+      "url": "https://suzumiyaharuhi719.github.io/kobe-assets-1/air_mysterious_valley-full.kvt.gz",
+      "bytes": 50780576,
+      "sha256": "b33767d1c10c4153ada8528b9a5d8e1913db658cc7edaee418836f69ffbe7c71",
+      "format": "KVT1",
+      "contentEncoding": "identity",
+      "projection": {
+        "type": "local",
+        "zSign": 1,
+        "originLonDeg": -106,
+        "originLatDeg": -6,
+        "altOffsetM": 0
+      },
+      "boundsM": [
+        -65536,
+        65536,
+        -65536,
+        65536
+      ],
+      "levels": 5,
+      "rootCols": 1,
+      "rootRows": 1,
+      "tiles": 341,
+      "indexBytes": 13832
+    },
+    {
+      "key": "air_vietnam",
+      "expectedId": "air_vietnam",
+      "quality": "full",
+      "url": "https://suzumiyaharuhi719.github.io/kobe-assets-1/air_vietnam-full.kvt.gz",
+      "bytes": 52278024,
+      "sha256": "8ab61c09e436e37738435a7df47ec18ea884a8edff68465cf196dc0094c17b6a",
+      "format": "KVT1",
+      "contentEncoding": "identity",
+      "projection": {
+        "type": "local",
+        "zSign": 1,
+        "originLonDeg": -121,
+        "originLatDeg": -9,
+        "altOffsetM": 0
+      },
+      "boundsM": [
+        -65536,
+        65536,
+        -65536,
+        65536
+      ],
+      "levels": 5,
+      "rootCols": 1,
+      "rootRows": 1,
+      "tiles": 341,
+      "indexBytes": 13832
+    },
+    {
+      "key": "spain",
+      "expectedId": "spain",
+      "quality": "full",
+      "url": "https://suzumiyaharuhi719.github.io/kobe-assets-1/spain-full.kvt.gz",
+      "bytes": 51595328,
+      "sha256": "aa295f8ba61b12fd26bb0fc9fc1267cc334b3ff39648daef13485b3c92bd16ed",
+      "format": "KVT1",
+      "contentEncoding": "identity",
+      "projection": {
+        "type": "local",
+        "zSign": 1,
+        "originLonDeg": -109,
+        "originLatDeg": -9,
+        "altOffsetM": 0
+      },
+      "boundsM": [
+        -65536,
+        65536,
+        -65536,
+        65536
+      ],
+      "levels": 5,
+      "rootCols": 1,
+      "rootRows": 1,
+      "tiles": 341,
+      "indexBytes": 13832
+    },
+    {
+      "key": "air_afghan",
+      "expectedId": "air_afghan",
+      "quality": "full",
+      "url": "https://suzumiyaharuhi719.github.io/kobe-assets-1/air_afghan-full.kvt.gz",
+      "bytes": 52917768,
+      "sha256": "f957e964f68b5e83d78068bd87c38e6845a0d6407983a0b94d0d2fbae8d3c3c8",
+      "format": "KVT1",
+      "contentEncoding": "identity",
+      "projection": {
+        "type": "local",
+        "zSign": 1,
+        "originLonDeg": -124,
+        "originLatDeg": -6,
+        "altOffsetM": 0
+      },
+      "boundsM": [
+        -65536,
+        65536,
+        -65536,
+        65536
+      ],
+      "levels": 5,
+      "rootCols": 1,
+      "rootRows": 1,
+      "tiles": 341,
+      "indexBytes": 13832
+    },
+    {
+      "key": "air_smolensk",
+      "expectedId": "air_smolensk",
+      "quality": "full",
+      "url": "https://suzumiyaharuhi719.github.io/kobe-assets-1/air_smolensk-full.kvt.gz",
+      "bytes": 52205232,
+      "sha256": "c0dd3a02017cd5a0ecc99d876aa11cbaff805a8014c3fbe559719c1a6b29b9e9",
+      "format": "KVT1",
+      "contentEncoding": "identity",
+      "projection": {
+        "type": "local",
+        "zSign": 1,
+        "originLonDeg": -97,
+        "originLatDeg": -6,
+        "altOffsetM": 0
+      },
+      "boundsM": [
+        -65536,
+        65536,
+        -65536,
+        65536
+      ],
+      "levels": 5,
+      "rootCols": 1,
+      "rootRows": 1,
+      "tiles": 341,
+      "indexBytes": 13832
+    },
+    {
+      "key": "avg_northern_india",
+      "expectedId": "avg_northern_india",
+      "quality": "full",
+      "url": "https://suzumiyaharuhi719.github.io/kobe-assets-1/avg_northern_india-full.kvt.gz",
+      "bytes": 50450336,
+      "sha256": "73ea8446dad12d61f5a089e39dce5396498e1951081dd92f3f59dbace65ef463",
+      "format": "KVT1",
+      "contentEncoding": "identity",
+      "projection": {
+        "type": "local",
+        "zSign": 1,
+        "originLonDeg": -115,
+        "originLatDeg": -9,
+        "altOffsetM": 0
+      },
+      "boundsM": [
+        -65536,
+        65536,
+        -65536,
+        65536
+      ],
+      "levels": 5,
+      "rootCols": 1,
+      "rootRows": 1,
+      "tiles": 341,
+      "indexBytes": 13832
+    },
+    {
+      "key": "air_south_eastern_city",
+      "expectedId": "air_south_eastern_city",
+      "quality": "full",
+      "url": "https://suzumiyaharuhi719.github.io/kobe-assets-1/air_south_eastern_city-full.kvt.gz",
+      "bytes": 55816640,
+      "sha256": "7855a23a92351274bbd4dbab25ae261279ccc24feb694f1571682f7bf4ab169e",
+      "format": "KVT1",
+      "contentEncoding": "identity",
+      "projection": {
+        "type": "local",
+        "zSign": 1,
+        "originLonDeg": -94,
+        "originLatDeg": -6,
+        "altOffsetM": 0
+      },
+      "boundsM": [
+        -65536,
+        65536,
+        -65536,
+        65536
+      ],
+      "levels": 5,
+      "rootCols": 1,
+      "rootRows": 1,
+      "tiles": 341,
+      "indexBytes": 13832
+    },
+    {
+      "key": "air_israel",
+      "expectedId": "air_israel",
+      "quality": "full",
+      "url": "https://suzumiyaharuhi719.github.io/kobe-assets-1/air_israel-full.kvt.gz",
+      "bytes": 49183408,
+      "sha256": "9757d57399b3ad5910926ae7c8cf90f6e0b4a450486fa770c7cd763a91f77e73",
+      "format": "KVT1",
+      "contentEncoding": "identity",
+      "projection": {
+        "type": "local",
+        "zSign": 1,
+        "originLonDeg": -112,
+        "originLatDeg": -6,
+        "altOffsetM": 0
+      },
+      "boundsM": [
+        -65536,
+        65536,
+        -65536,
+        65536
+      ],
+      "levels": 5,
+      "rootCols": 1,
+      "rootRows": 1,
+      "tiles": 341,
+      "indexBytes": 13832
+    },
+    {
+      "key": "air_falklands",
+      "expectedId": "air_falklands",
+      "quality": "full",
+      "url": "https://suzumiyaharuhi719.github.io/kobe-assets-1/air_falklands-full.kvt.gz",
+      "bytes": 49936976,
+      "sha256": "d2b78183074ad731a07bba657ec06560b89e8fc0d424e6ba874483d25f1c2162",
+      "format": "KVT1",
+      "contentEncoding": "identity",
+      "projection": {
+        "type": "local",
+        "zSign": 1,
+        "originLonDeg": -118,
+        "originLatDeg": -6,
+        "altOffsetM": 0
+      },
+      "boundsM": [
+        -65536,
+        65536,
+        -65536,
+        65536
+      ],
+      "levels": 5,
+      "rootCols": 1,
+      "rootRows": 1,
+      "tiles": 341,
+      "indexBytes": 13832
+    },
+    {
+      "key": "avg_egypt_sinai",
+      "expectedId": "avg_egypt_sinai",
+      "quality": "full",
+      "url": "https://suzumiyaharuhi719.github.io/kobe-assets-1/avg_egypt_sinai-full.kvt.gz",
+      "bytes": 51470200,
+      "sha256": "791b17916a8b3a8df8c7548d2a44756c3c8aa96c494520b82d6804909d472604",
+      "format": "KVT1",
+      "contentEncoding": "identity",
+      "projection": {
+        "type": "local",
+        "zSign": 1,
+        "originLonDeg": -118,
+        "originLatDeg": -9,
+        "altOffsetM": 0
+      },
+      "boundsM": [
+        -65536,
+        65536,
+        -65536,
+        65536
+      ],
+      "levels": 5,
+      "rootCols": 1,
+      "rootRows": 1,
+      "tiles": 341,
+      "indexBytes": 13832
+    },
+    {
+      "key": "moscow",
+      "expectedId": "moscow",
+      "quality": "full",
+      "url": "https://suzumiyaharuhi719.github.io/kobe-assets-1/moscow-full.kvt.gz",
+      "bytes": 50756120,
+      "sha256": "80dedbb3c86b8a42cc24d90f5f3f6803187b7e45f951540799970b36dd11d2b3",
+      "format": "KVT1",
+      "contentEncoding": "identity",
+      "projection": {
+        "type": "local",
+        "zSign": 1,
+        "originLonDeg": -112,
+        "originLatDeg": -9,
+        "altOffsetM": 0
+      },
+      "boundsM": [
+        -65536,
+        65536,
+        -65536,
+        65536
+      ],
+      "levels": 5,
+      "rootCols": 1,
+      "rootRows": 1,
+      "tiles": 341,
+      "indexBytes": 13832
     }
   ]
 }
