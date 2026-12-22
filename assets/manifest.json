@@ -1,10 +1,11 @@
 {
   "schema": "kobe-viewer-assets/1",
   "source": {
-    "commit": "e65cdd09a42a9e3e6ed4c62a90ce4f219cc15224"
+    "commit": "d56ba5a885adeaea6f62768f06b2ea54b948a161"
   },
   "models": {
     "url": "models.kvms",
+    "rangeUrl": "models.kvms.gz",
     "bytes": 6653995,
     "sha256": "dd19fbad58dd89a5275700821f3ccf2a0c31e0348982307391a0baa5b6c28332",
     "format": "KVMS",
