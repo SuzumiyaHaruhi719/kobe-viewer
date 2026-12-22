@@ -1,0 +1,3 @@
+body_bottom
+body_top
+gun_barrel

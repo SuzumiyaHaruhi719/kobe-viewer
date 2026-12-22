@@ -1,0 +1,6 @@
+body_front
+turret_front
+optic_turret
+gun_barrel
+loader
+gunner

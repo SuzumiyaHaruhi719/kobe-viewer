@@ -1,0 +1,7 @@
+body_bottom
+gun_barrel
+body_top
+wheel_r_01
+wheel_l_01
+wheel_r_02
+wheel_l_02

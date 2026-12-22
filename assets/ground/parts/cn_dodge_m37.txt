@@ -1,0 +1,9 @@
+body_front
+wheel_l_01
+wheel_r_01
+wheel_l_02
+wheel_r_02
+driver
+commander
+engine
+transmission

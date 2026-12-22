@@ -1,0 +1,7 @@
+turret_01_front
+turret_01_back
+turret_01_side
+turret_01_top
+gun_barrel
+ex_decor_01
+gunner

@@ -1,0 +1,11 @@
+body_side
+turret_02_back
+wheel_r_01
+wheel_r_02
+wheel_l_01
+wheel_l_02
+gun_mask
+gun_barrel
+loader
+gunner
+cannon_breech

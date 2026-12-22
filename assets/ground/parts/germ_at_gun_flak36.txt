@@ -1,0 +1,13 @@
+turret_front
+turret_side
+body_front
+optic_gun
+gun_barrel
+loader
+gunner
+commander
+drive_turret_v
+drive_turret_h
+cannon_breech
+ammo_turret_01
+ammo_turret_02

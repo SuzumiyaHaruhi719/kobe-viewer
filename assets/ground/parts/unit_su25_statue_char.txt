@@ -1,0 +1,13 @@
+fuse
+tail
+fuse1
+cover1
+fin
+wing_r
+wing1_r
+wing2_r
+wing_l
+wing1_l
+wing2_l
+stab1
+stab2

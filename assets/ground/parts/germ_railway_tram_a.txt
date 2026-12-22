@@ -1,0 +1,17 @@
+body
+ex_armor_01
+ex_armor_02
+ex_armor_l_01
+ex_armor_l_02
+ex_armor_l_03
+ex_armor_r_01
+ex_armor_r_02
+ex_armor_r_03
+ex_armor_r_04
+ex_armor_r_05
+ex_armor_r_06
+ex_armor_r_07
+ex_armor_r_08
+ex_armor_r_09
+ex_armor_r_10
+ex_armor_r_11

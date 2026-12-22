@@ -1,0 +1,16 @@
+turret_top
+turret_side
+turret_front
+turret_back
+body_front
+body_bottom
+ex_armor_01
+turret_01_back
+wheel_r_01
+wheel_l_01
+optic_gun
+gun_barrel
+loader
+gunner
+drive_turret_v
+cannon_breech
