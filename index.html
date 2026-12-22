@@ -9,9 +9,9 @@
   <link rel="icon" href="data:,">
   
 <script type="module">
-import init, * as bindings from './kv-web-5b4ec4b0719a936d.js';
+import init, * as bindings from './kv-web-4b37bc1cfd17d318.js';
 
-const wasm = await init({ module_or_path: './kv-web-25d2857ac8225516_bg.wasm' });
+const wasm = await init({ module_or_path: './kv-web-488eef2d51be3d7_bg.wasm' });
 
 
 window.wasmBindings = bindings;
@@ -20,6 +20,8 @@ window.wasmBindings = bindings;
 dispatchEvent(new CustomEvent("TrunkApplicationStarted", {detail: {wasm}}));
 
 </script>
+  
+  
   
   
   
@@ -167,6 +169,16 @@ dispatchEvent(new CustomEvent("TrunkApplicationStarted", {detail: {wasm}}));
     }
   </style>
   <script>
+    // The accent chosen on the site, before the first paint. kv-ui's theme.rs reads the same key.
+    try {
+      const accent = localStorage.getItem('kobe_accent') || '';
+      if (/^#[0-9a-f]{6}$/i.test(accent)) {
+        document.documentElement.style.setProperty('--ef-signal', accent);
+        document.documentElement.style.setProperty('--ef-plate-y', accent);
+      }
+    } catch (_) {}
+  </script>
+  <script>
     // Defensive guard for headless Chromium / Android WebView builds where ResizeObserver
     // reports unscaled CSS pixels in `devicePixelContentBoxSize` when DPR > 1.
     (() => {
@@ -272,7 +284,7 @@ dispatchEvent(new CustomEvent("TrunkApplicationStarted", {detail: {wasm}}));
       }
     };
   </script>
-<link rel="modulepreload" href="./kv-web-5b4ec4b0719a936d.js" crossorigin="anonymous" integrity="sha384-Xh/PXvCXkzldqObbpMW8OnR/lCHERZzrvpfW0MB0l3VKxoH7GTwX/2Y9CmT3okC+"><link rel="preload" href="./kv-web-25d2857ac8225516_bg.wasm" crossorigin="anonymous" integrity="sha384-lXIBbuvKQRLgRiASaaRMoxe++zVtAW2dQUi5B9X4ghmjXCIvqrjel8oa3n90HDG/" as="fetch" type="application/wasm"></head>
+<link rel="modulepreload" href="./kv-web-4b37bc1cfd17d318.js" crossorigin="anonymous" integrity="sha384-JEbGwnHQsA2MTihiPj1DKVvEY7w7gDo+9utVU+I0cTFkKx9tvtwcjOccOzAIyEdR"><link rel="preload" href="./kv-web-488eef2d51be3d7_bg.wasm" crossorigin="anonymous" integrity="sha384-9kr4ybO3lTgNNC/ASBVtIjv373dRTL5OJPPv+o3ncsKW/CMfC56+kz1Dur8avjXX" as="fetch" type="application/wasm"></head>
 <body>
   <canvas id="kv-3d-canvas"></canvas>
   <div id="kv-boot-shell" aria-live="polite">
