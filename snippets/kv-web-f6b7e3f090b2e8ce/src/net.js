@@ -86,7 +86,7 @@ export async function download(spec, progress) {
     return bytes;
 }
 
-async function once({ url, limit = Infinity, foreign, low, fresh, signal }, n, progress) {
+async function once({ url, limit = Infinity, foreign, low, fresh, signal, peek }, n, progress) {
     const stop = new AbortController();
     let timer;
     const expect = (ms) => {
@@ -120,6 +120,7 @@ async function once({ url, limit = Infinity, foreign, low, fresh, signal }, n, p
             size += value.byteLength;
             if (size > limit) throw new Final('TOO_BIG');
             parts.push(value);
+            if (peek?.(value, size - value.byteLength)) peek = undefined;
             // A compressed answer declares its packed length. Then the total is simply unknown.
             progress?.(size, size <= declared ? declared : 0, 0);
         }

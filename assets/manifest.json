@@ -1,7 +1,7 @@
 {
   "schema": "kobe-viewer-assets/1",
   "source": {
-    "commit": "3a03dc5c33902e68982cdfaae87d40e035845cff"
+    "commit": "2fdd28cb66531fa2337896ff33bc5e670b6a3462"
   },
   "models": {
     "url": "models.kvms",

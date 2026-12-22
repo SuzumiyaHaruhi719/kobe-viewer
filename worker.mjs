@@ -229,8 +229,11 @@ async function loadWasm() {
 
 let priority = 0;
 let opened = false;
+// The end of a ground battle that was opened while it was still downloading. Null when it failed.
+let arrived;
+const tail = new Promise(resolve => { arrived = resolve; });
 
-async function ingest(type, buf, publicMode, maxText) {
+async function ingest(type, buf, publicMode, maxText, partial) {
     let input = new Uint8Array(buf);
     const zipped = type === 1 && input[0] === 80 && input[1] === 75;
     if (type === 0 || zipped) check(buf.byteLength <= MAX_ARCHIVE, "INPUT_LIMIT");
@@ -241,7 +244,7 @@ async function ingest(type, buf, publicMode, maxText) {
     const ptr = e.kv_alloc(input.length) >>> 0;
     check(ptr, "MEMORY");
     new Uint8Array(e.memory.buffer, ptr, input.length).set(input);
-    check(e.kv_decode(type, publicMode) === 0, "INVALID_INPUT");
+    check(e.kv_decode(partial ? 3 : type, publicMode) === 0, "INVALID_INPUT");
     const decoded = performance.now();
     const output = () => {
         const at = e.kv_ptr() >>> 0, len = e.kv_len() >>> 0;
@@ -256,23 +259,42 @@ async function ingest(type, buf, publicMode, maxText) {
         check(e.kv_chunk(i), "BUILD");
         return output();
     };
+    // Ground battles bring one more block: turret angles and the roster.
+    const ground = e.kv_ground() ? output() : null;
+    const from = ground ? e.kv_start() : 0;
+    // What every hit did takes as long again. It follows once the battle plays.
+    const hits = async () => {
+        if (!ground) return null;
+        if (partial) {
+            const more = await tail;
+            const at = more ? e.kv_rest(more.byteLength) >>> 0 : 0;
+            if (!at) return null;
+            new Uint8Array(e.memory.buffer, at, more.byteLength).set(new Uint8Array(more));
+            if (!e.kv_join()) return null;
+        }
+        return e.kv_ground_hits() ? output() : null;
+    };
     const stats = () => ({ decodeMs: decoded - start, buildMs, peakBytes: e.memory.buffer.byteLength });
-    return { meta, objects, chunk, stats };
+    return { meta, objects, ground, hits, chunk, stats, from };
 }
 
 async function open({ kind, buf, opts }) {
-    const type = ["wtcb", "acmi", "kvm"].indexOf(kind);
+    // The start of a ground battle. Its end follows in a "rest" message.
+    const partial = kind === "wtcb-part";
+    const type = ["wtcb", "acmi", "kvm"].indexOf(partial ? "wtcb" : kind);
     const publicMode = opts?.publicMode !== false;
     check(type >= 0 && buf instanceof ArrayBuffer && buf.byteLength > 0, "INVALID_INPUT");
     const remote = opts?.remote === true;
     if (remote) check(buf.byteLength <= MAX_REMOTE, "INPUT_LIMIT");
-    const { meta, objects, chunk, stats } = type === 2 ? cache(buf, publicMode)
-        : await ingest(type, buf, publicMode, remote ? MAX_REMOTE_TEXT : MAX_TEXT);
+    const { meta, objects, ground, hits, chunk, stats, from = 0 } = type === 2 ? cache(buf, publicMode)
+        : await ingest(type, buf, publicMode, remote ? MAX_REMOTE_TEXT : MAX_TEXT, partial);
     buf = null;
     const count = meta.chunk_count;
-    const first = Math.max(0, Math.min(count - 1, Math.floor(-meta.t_start / meta.chunk_seconds)));
+    const first = Math.max(0, Math.min(count - 1, Math.floor((from - meta.t_start) / meta.chunk_seconds)));
     const bytes = chunk(first);
-    postMessage({ type: "meta", meta, objects }, [objects]);
+    priority ||= from;
+    if (ground) postMessage({ type: "meta", meta, objects, ground }, [objects, ground]);
+    else postMessage({ type: "meta", meta, objects }, [objects]);
     postMessage({ type: "chunk", index: first, bytes }, [bytes]);
 
     const pending = Array.from({ length: count }, (_, i) => i).filter(i => i !== first);
@@ -288,11 +310,15 @@ async function open({ kind, buf, opts }) {
         const bytes = chunk(index);
         postMessage({ type: "chunk", index, bytes }, [bytes]);
     }
+    const late = await hits?.();
+    if (late) postMessage({ type: "ground", ground: late }, [late]);
+    else if (ground) postMessage({ type: "ground", ground: null });
     postMessage({ type: "done", stats: stats() });
 }
 
 self.onmessage = ({ data }) => {
     if (data?.type === "prioritize" && Number.isFinite(data.t)) priority = data.t;
+    if (data?.type === "rest") arrived(data.buf instanceof ArrayBuffer ? data.buf : null);
     if (data?.type !== "open" || opened) return;
     opened = true;
     open(data).catch(error => {
