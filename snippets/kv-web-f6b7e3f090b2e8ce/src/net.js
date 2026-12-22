@@ -86,6 +86,27 @@ export async function download(spec, progress) {
     return bytes;
 }
 
+// Optional, same host as the terrain. Never let a damaged compressed file expand without a bound.
+export async function buildings(terrain, level, signal) {
+    if (!/^[a-z0-9_]+$/.test(level)) throw new Error('bad level');
+    const url = new URL('../buildings/' + level + '.kvb.gz', terrain).href;
+    const data = await download({ url, signal, foreign: true, low: true, limit: 8000000 });
+    const reader = new Blob([data]).stream().pipeThrough(new DecompressionStream('gzip')).getReader();
+    const chunks = [];
+    let size = 0;
+    for (;;) {
+        const { value, done } = await reader.read();
+        if (done) break;
+        size += value.length;
+        if (size > 32 << 20 || signal.aborted) {
+            await reader.cancel();
+            throw new Error('building download stopped');
+        }
+        chunks.push(value);
+    }
+    return new Uint8Array(await new Blob(chunks).arrayBuffer());
+}
+
 async function once({ url, limit = Infinity, foreign, low, fresh, signal, peek }, n, progress) {
     const stop = new AbortController();
     let timer;
