@@ -9,9 +9,9 @@
   <link rel="icon" href="data:,">
   
 <script type="module">
-import init, * as bindings from './kv-web-ed3643c5142af0a8.js';
+import init, * as bindings from './kv-web-5b79de9eed0479ba.js';
 
-const wasm = await init({ module_or_path: './kv-web-f6af81a4549d49e8_bg.wasm' });
+const wasm = await init({ module_or_path: './kv-web-dacf5901b1589c2d_bg.wasm' });
 
 
 window.wasmBindings = bindings;
@@ -298,7 +298,10 @@ dispatchEvent(new CustomEvent("TrunkApplicationStarted", {detail: {wasm}}));
       },
       end() {
         this.over = true;
-        document.getElementById('kv-boot-shell')?.classList.add('kv-ready');
+        const shell = document.getElementById('kv-boot-shell');
+        shell?.classList.add('kv-ready');
+        // Gone after the fade: hidden, its moving bar would still cost time in every frame.
+        setTimeout(() => shell?.remove(), 400);
       },
     };
     // The player did not arrive whole. Try twice more by itself, then ask.
@@ -394,7 +397,7 @@ dispatchEvent(new CustomEvent("TrunkApplicationStarted", {detail: {wasm}}));
       }
     };
   </script>
-<link rel="modulepreload" href="./kv-web-ed3643c5142af0a8.js" crossorigin="anonymous" integrity="sha384-V+0BkiP/9jYcb2msR2GIl1QQ/nty1RMSCKZofq6+pRmY4DErHxFcR7xU/DPCd8uS"><link rel="modulepreload" href="./snippets/kv-web-f6b7e3f090b2e8ce/src/net.js" crossorigin="anonymous" integrity="sha384-QWUDmYlTGcfKprbcisL5T7IzZ9FTG8iQIpJIhUMklrLCMx7ZKjbzU7mJ2nb3jPOc"><link rel="preload" href="./kv-web-f6af81a4549d49e8_bg.wasm" crossorigin="anonymous" integrity="sha384-0tqZXCufAlRTI6fRbQSMWCcjpfFMEPpvPhm/BqfxgH0EnttpR9dMAkQb9nsywBUs" as="fetch" type="application/wasm"></head>
+<link rel="modulepreload" href="./kv-web-5b79de9eed0479ba.js" crossorigin="anonymous" integrity="sha384-C7o+IS5y6EunGRRfpnqFLv3BglOM5DhqSF8YH3JHu61jLMiChX26c1Wrz/fzgcjF"><link rel="modulepreload" href="./snippets/kv-web-f6b7e3f090b2e8ce/src/net.js" crossorigin="anonymous" integrity="sha384-QWUDmYlTGcfKprbcisL5T7IzZ9FTG8iQIpJIhUMklrLCMx7ZKjbzU7mJ2nb3jPOc"><link rel="preload" href="./kv-web-dacf5901b1589c2d_bg.wasm" crossorigin="anonymous" integrity="sha384-pOFCozHTnfT94mYKviDfuYqswtL6XGoRSYeTPWdJQMpTm2mWqa9oSYEZzabLS83M" as="fetch" type="application/wasm"></head>
 <body>
   <canvas id="kv-3d-canvas"></canvas>
   <div id="kv-boot-shell" aria-live="polite">
