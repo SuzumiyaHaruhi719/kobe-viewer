@@ -9,9 +9,9 @@
   <link rel="icon" href="data:,">
   
 <script type="module">
-import init, * as bindings from './kv-web-cc3d23d068fa45b4.js';
+import init, * as bindings from './kv-web-227043e836a7f5dd.js';
 
-const wasm = await init({ module_or_path: './kv-web-48942179bd64313d_bg.wasm' });
+const wasm = await init({ module_or_path: './kv-web-6e6730825adb52ac_bg.wasm' });
 
 
 window.wasmBindings = bindings;
@@ -259,13 +259,13 @@ dispatchEvent(new CustomEvent("TrunkApplicationStarted", {detail: {wasm}}));
       }
     };
     // A link to a recording: ask for it now, while the player itself is still on its way. Only the
-    // addresses the player would accept (contract v0.31; deep_link.rs checks again).
+    // addresses the player would accept (contract v0.32; deep_link.rs checks again).
     window.__kvEarly = {};
     const kvLink = new URLSearchParams(location.hash.slice(1) || location.search);
     const kvWants = kvLink.has('src') || kvLink.has('handoff');
     {
       const src = kvLink.get('src') || '';
-      if (/^https:\/\/raw\.githubusercontent\.com\/SuzumiyaHaruhi719\/(?:(?:wt-air-rb-kobe-web|wt-air-rb-kobe-wtcb-[0-9]{2})\/wtcb-p[0-9]{2}|wt-air-rb-kobe-web\/wtcb-tss(?:-[0-9]{2})?)\/[0-9a-f]{16}\.wtcb$/.test(src)) {
+      if (/^https:\/\/raw\.githubusercontent\.com\/SuzumiyaHaruhi719\/(?:(?:(?:wt-air-rb-kobe-web|wt-air-rb-kobe-wtcb-[0-9]{2})\/wtcb-p[0-9]{2}|wt-air-rb-kobe-web\/wtcb-tss(?:-[0-9]{2})?)\/[0-9a-f]{16}\.wtcb|kobe-(?:sqb|gtss)-[0-9]{2}\/main\/[0-9a-f]{16}\.wtc2)$/.test(src)) {
         const early = fetch(src, { mode: 'cors', credentials: 'omit', redirect: 'error' });
         early.catch(() => {}); // net.js sees the failure and tries again
         window.__kvEarly[src] = early;
@@ -397,7 +397,7 @@ dispatchEvent(new CustomEvent("TrunkApplicationStarted", {detail: {wasm}}));
       }
     };
   </script>
-<link rel="modulepreload" href="./kv-web-cc3d23d068fa45b4.js" crossorigin="anonymous" integrity="sha384-cqAuY/CfCGiiPV40PTflH73+ZJnhSf1/jgJ4W3WVvVolEarlndQ/XWgfUPUVKWhT"><link rel="modulepreload" href="./snippets/kv-web-f6b7e3f090b2e8ce/src/net.js" crossorigin="anonymous" integrity="sha384-5rWeotlOI2JLKeERSTE4mxsGaDehjqdjgULX8S3y72IjL3Vb2xAPsaSPxtGTT5mx"><link rel="preload" href="./kv-web-48942179bd64313d_bg.wasm" crossorigin="anonymous" integrity="sha384-/QaOtMFlIpgH1uYz2RwW8UC/p5kv1jomXJTBGv/GIp+Rtl2GXrDB9KnjVltzuMBF" as="fetch" type="application/wasm"></head>
+<link rel="modulepreload" href="./kv-web-227043e836a7f5dd.js" crossorigin="anonymous" integrity="sha384-V8xa1CUqgajp7Wn41ybHbsWHHdloypIw3bvCxzcHy9dMUPhMaQsOOKuGlw4muLFw"><link rel="modulepreload" href="./snippets/kv-web-f6b7e3f090b2e8ce/src/net.js" crossorigin="anonymous" integrity="sha384-XW4utcntzoExs4vb4SKQeqTkDSQTNiFQLa6EhlP6PMwvGGmyrtea/Rcgr38kxuNf"><link rel="preload" href="./kv-web-6e6730825adb52ac_bg.wasm" crossorigin="anonymous" integrity="sha384-FplKCx8JYCBuyDN0udV3KCIGn3DHbdKRIVGCiYFB7+M0LUc8nWpS7yuSdYF33y03" as="fetch" type="application/wasm"></head>
 <body>
   <canvas id="kv-3d-canvas"></canvas>
   <div id="kv-boot-shell" aria-live="polite">
