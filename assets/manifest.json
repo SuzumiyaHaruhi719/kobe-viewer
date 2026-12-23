@@ -1,7 +1,7 @@
 {
   "schema": "kobe-viewer-assets/1",
   "source": {
-    "commit": "7c82b9d4ca5dfbb77ccda74b847530a05392c57e"
+    "commit": "c922213ef7d5bbea5f74bf1917dcbbc643fd2a6b"
   },
   "models": {
     "url": "models.kvms",
@@ -3442,6 +3442,118 @@
       "rootRows": 1,
       "tiles": 5461,
       "indexBytes": 218632
+    },
+    {
+      "key": "avn_norway_islands_ground",
+      "expectedId": "avn_norway_islands_ground",
+      "quality": "full",
+      "url": "https://suzumiyaharuhi719.github.io/kobe-ground-2/terrain/avn_norway_islands_ground.kvt.gz",
+      "bytes": 7407752,
+      "sha256": "77fd0e7e3e5427abaa01c868a4d91f476a2673f245c39d949bf22603ed55c429",
+      "format": "KVT1",
+      "contentEncoding": "identity",
+      "projection": {
+        "type": "local",
+        "zSign": 1,
+        "originLonDeg": 0,
+        "originLatDeg": 0,
+        "altOffsetM": 0
+      },
+      "boundsM": [
+        -75776,
+        55296,
+        -55296,
+        75776
+      ],
+      "levels": 6,
+      "rootCols": 1,
+      "rootRows": 1,
+      "tiles": 1365,
+      "indexBytes": 54792
+    },
+    {
+      "key": "avn_coral_islands_ground",
+      "expectedId": "avn_coral_islands_ground",
+      "quality": "full",
+      "url": "https://suzumiyaharuhi719.github.io/kobe-ground-2/terrain/avn_coral_islands_ground.kvt.gz",
+      "bytes": 7114264,
+      "sha256": "e56661b6af057514c6c16870527856f8132a253eb132ba669da6046774dbbee4",
+      "format": "KVT1",
+      "contentEncoding": "identity",
+      "projection": {
+        "type": "local",
+        "zSign": 1,
+        "originLonDeg": 0,
+        "originLatDeg": 0,
+        "altOffsetM": 0
+      },
+      "boundsM": [
+        -73728,
+        57344,
+        -57344,
+        73728
+      ],
+      "levels": 6,
+      "rootCols": 1,
+      "rootRows": 1,
+      "tiles": 1365,
+      "indexBytes": 54792
+    },
+    {
+      "key": "avn_ireland_bay_ground",
+      "expectedId": "avn_ireland_bay_ground",
+      "quality": "full",
+      "url": "https://suzumiyaharuhi719.github.io/kobe-ground-2/terrain/avn_ireland_bay_ground.kvt.gz",
+      "bytes": 7655248,
+      "sha256": "dd94d8e49b832ee5ea960f2375eba0af6c5c83bd462a4cf2a8f48a1bc474fb99",
+      "format": "KVT1",
+      "contentEncoding": "identity",
+      "projection": {
+        "type": "local",
+        "zSign": 1,
+        "originLonDeg": 0,
+        "originLatDeg": 0,
+        "altOffsetM": 0
+      },
+      "boundsM": [
+        -52000,
+        44000,
+        -40000,
+        56000
+      ],
+      "levels": 6,
+      "rootCols": 1,
+      "rootRows": 1,
+      "tiles": 1365,
+      "indexBytes": 54792
+    },
+    {
+      "key": "avn_africa_gulf_ground",
+      "expectedId": "avn_africa_gulf_ground",
+      "quality": "full",
+      "url": "https://suzumiyaharuhi719.github.io/kobe-ground-2/terrain/avn_africa_gulf_ground.kvt.gz",
+      "bytes": 7181480,
+      "sha256": "ebaaa571c7576a2a36bfa89d635ba8f7a6c7d2c08aee5f69c4c100eb6d919a3a",
+      "format": "KVT1",
+      "contentEncoding": "identity",
+      "projection": {
+        "type": "local",
+        "zSign": 1,
+        "originLonDeg": 0,
+        "originLatDeg": 0,
+        "altOffsetM": 0
+      },
+      "boundsM": [
+        -52122,
+        43878,
+        -36216,
+        59784
+      ],
+      "levels": 6,
+      "rootCols": 1,
+      "rootRows": 1,
+      "tiles": 1365,
+      "indexBytes": 54792
     }
   ]
 }
